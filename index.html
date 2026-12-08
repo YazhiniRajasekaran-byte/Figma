@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>College Tech Fest 2026 - Event Registration</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .event-registration {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 650px;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .rectangle {
+      background-color: #a993f7;
+      padding: 22px;
+      border-radius: 6px;
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .text-wrapper {
+      font-size: 20px;
+      font-weight: bold;
+      color: #111111;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .form-field label {
+      font-size: 12px;
+      font-weight: bold;
+      color: #222222;
+      letter-spacing: 0.5px;
+    }
+
+    .form-field input {
+      background-color: #9b87f5;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 14px 16px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .form-field input::placeholder {
+      color: #ede9fe;
+    }
+
+    .btn-wrap {
+      text-align: center;
+      margin-top: 28px;
+    }
+
+    .register-btn {
+      background-color: #3898ec;
+      color: #111111;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 44px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .register-btn:hover {
+      background-color: #2583d6;
+    }
+  </style>
+</head>
+<body>
+  <div class="event-registration">
+    <div class="rectangle">
+      <p class="text-wrapper">College Tech Fest 2026 - Event Registration</p>
+    </div>
+
+    <form action="confirmation.html" method="get">
+      <div class="form-field">
+        <label for="email">EMAIL ID</label>
+        <input id="email" name="email" type="email" required placeholder="Enter your email" />
+      </div>
+
+      <div class="form-field">
+        <label for="department">DEPARTMENT</label>
+        <input id="department" name="department" type="text" required placeholder="Enter your department" />
+      </div>
+
+      <div class="form-field">
+        <label for="eventName">EVENT NAME</label>
+        <input id="eventName" name="eventName" type="text" required placeholder="Enter event name" />
+      </div>
+
+      <div class="btn-wrap">
+        <button type="submit" class="register-btn">REGISTER</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
